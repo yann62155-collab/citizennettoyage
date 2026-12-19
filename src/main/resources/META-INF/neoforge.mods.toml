@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "citizennettoyage"
+version = "1.0.0"
+displayName = "Citizen Nettoyage"
+authors = "Ishawakiii"
+description = '''
+Nettoyage automatique du serveur Citizen pendant les heures de fermeture :
+items au sol, flèches, orbes d'XP, monstres, sauvegarde du monde, mémoire et rapport Discord.
+'''
+
+[[dependencies.citizennettoyage]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.215,)"
+ordering = "NONE"
+side = "SERVER"
+
+[[dependencies.citizennettoyage]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "SERVER"
