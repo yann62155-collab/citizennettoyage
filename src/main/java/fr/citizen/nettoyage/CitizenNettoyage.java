@@ -111,11 +111,10 @@ public class CitizenNettoyage {
             server.getPlayerList().saveAll();
         }
 
-        long ramApres = ramAvant;
         if (config.liberationRam) {
             System.gc();
-            ramApres = (rt.totalMemory() - rt.freeMemory()) / (1024 * 1024);
         }
+        long ramApres = config.liberationRam ? (rt.totalMemory() - rt.freeMemory()) / (1024 * 1024) : ramAvant;
         long ramMax = rt.maxMemory() / (1024 * 1024);
         long liberee = Math.max(0, ramAvant - ramApres);
 
